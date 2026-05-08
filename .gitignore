@@ -1,0 +1,17 @@
+# Rojo / Wally
+build/
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+sourcemap.json
+Packages/
+ServerPackages/
+DevPackages/
+
+# Lune / tool caches
+.lune/
+
+# OS
+.DS_Store
+Thumbs.db

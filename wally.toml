@@ -1,0 +1,22 @@
+[package]
+name = "iirya/roblox-game"
+description = "Vibecoded Roblox game"
+version = "0.1.0"
+license = "MIT"
+realm = "shared"
+registry = "https://github.com/UpliftGames/wally-index"
+
+[dependencies]
+# Common libraries — uncomment what you need
+# Roact = "roblox/roact@1.4.4"
+# Rodux = "roblox/rodux@3.0.0"
+# Promise = "evaera/roblox-lua-promise@4.0.0"
+# Knit = "sleitnick/knit@1.7.0"
+# Matter = "matter-ecs/matter@0.8.4"
+# TestEZ = "roblox/testez@0.4.1"
+
+[server-dependencies]
+# DataStore2 = "kampfkarren/datastore2@1.5.0"
+
+[dev-dependencies]
+# Jest = "jsdotlua/jest@3.10.0"
