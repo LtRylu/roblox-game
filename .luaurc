@@ -1,0 +1,11 @@
+{
+  "languageMode": "strict",
+  "lintErrors": true,
+  "globals": ["game", "workspace", "script", "shared", "_G", "plugin", "warn", "tick", "DebuggerManager", "settings", "elapsedTime", "time", "UserSettings", "PluginManager", "stats"],
+  "aliases": {
+    "shared": "./src/shared",
+    "server": "./src/server",
+    "client": "./src/client",
+    "packages": "./Packages"
+  }
+}
